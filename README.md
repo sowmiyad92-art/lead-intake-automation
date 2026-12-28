@@ -10,8 +10,7 @@ Urgency tiers. High means a cancel request, a billing problem, or a big purchase
 
 Anything the AI is unsure about goes to a separate needs-review tab, never forced into a tier.
 
-limits: how-it-works
-                                                        flowchart TD
+""'flowchart TD
     A[Form submission] --> B[Webhook with API key]
     B --> C[Save raw row to raw inbox]
     C --> D[Return 200 response]
@@ -24,7 +23,8 @@ limits: how-it-works
     E -. Gemini fails .-> K[Needs review row: AI failed]
     K --> L[Gmail failure alert]
     G --> M[Morning digest 10 AM weekdays]
-    H --> N[Evening urgent reminder 5 PM weekdays]
+    H --> N[Evening urgent reminder 5 PM weekdays] """
+
 
 Known limits.
 
