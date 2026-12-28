@@ -11,6 +11,7 @@ Urgency tiers. High means a cancel request, a billing problem, or a big purchase
 Anything the AI is unsure about goes to a separate needs-review tab, never forced into a tier.
 
 Flow diagram: see diagram.mmd
+https://github.com/sowmiyad92-art/lead-intake-automation/blob/main/diagram.mmd
 
 
 Known limits.
