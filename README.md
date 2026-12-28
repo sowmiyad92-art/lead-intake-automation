@@ -10,20 +10,7 @@ Urgency tiers. High means a cancel request, a billing problem, or a big purchase
 
 Anything the AI is unsure about goes to a separate needs-review tab, never forced into a tier.
 
-"flowchart TD
-    A[Form submission] --> B[Webhook with API key]
-    B --> C[Save raw row to raw inbox]
-    C --> D[Return 200 response]
-    D --> E[Gemini classifies: category, urgency, confidence, reason]
-    E --> F{Router}
-    F -->|Urgency not high, confidence ok| G[Classified leads sheet, status New]
-    F -->|Urgency high| H[Classified leads sheet, status New]
-    F -->|Confidence low| I[Needs review tab]
-    H --> J[Instant Gmail alert]
-    E -. Gemini fails .-> K[Needs review row: AI failed]
-    K --> L[Gmail failure alert]
-    G --> M[Morning digest 10 AM weekdays]
-    H --> N[Evening urgent reminder 5 PM weekdays] "
+Flow diagram: see diagram.mmd
 
 
 Known limits.
