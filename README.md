@@ -1,10 +1,12 @@
-Lead Intake Automation
+# Lead Intake Automation
 
 Automations fail silently, and urgent leads get lost. This flow takes every form submission, saves the raw message first, then uses Gemini to classify it as a lead, support or spam, with an urgency score. If any step fails, it emails me right away.
 
 I tested that on purpose. I swapped in a model that couldn't answer, and the flow logged one clean row for review and sent me exactly one alert. Nothing was lost.
 
-How it works. Every submission is saved raw first, so nothing is lost if a later step fails. Gemini then returns a category (lead, support or spam), an urgency (low, medium or high), a confidence level, and a one-line reason.
+## How it works
+
+Every submission is saved raw first, so nothing is lost if a later step fails. Gemini then returns a category (lead, support or spam), an urgency (low, medium or high), a confidence level, and a one-line reason.
 
 Urgency tiers. High means a cancel request, a billing problem, or a big purchase with a deadline. High leads get the evening reminder if they're still unhandled. Low and medium are logged to the sheet and listed in the morning digest, with no extra alerts.
 
@@ -14,7 +16,7 @@ Flow diagram: see diagram.mmd
 https://github.com/sowmiyad92-art/lead-intake-automation/blob/main/diagram.mmd
 
 
-Known limits.
+## Known limits
 
 Instant alerts: urgent leads trigger an email the moment they arrive, but there's no chat or sound alert yet. Only email is built.
 
@@ -29,7 +31,7 @@ Error handling: the failure alert was tested once, using a model that couldn't a
 Fallback model: if Gemini is unavailable, switching to another model takes a few minutes. Groq is a possible future fallback, but it's not built.
 
 
-How to Set it  up:
+## How to Set it  up:
 
 
 You'll need a free Make account, a Google account for Sheets and Gmail, and a Gemini API key.
