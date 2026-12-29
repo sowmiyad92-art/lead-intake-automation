@@ -4,6 +4,9 @@ Automations fail silently, and urgent leads get lost. This flow takes every form
 
 I tested that on purpose. I swapped in a model that couldn't answer, and the flow logged one clean row for review and sent me exactly one alert. Nothing was lost.
 
+## Demo Video
+https://youtu.be/MOm9Yc-Oyhs
+
 ## How it works
 
 Every submission is saved raw first, so nothing is lost if a later step fails. Gemini then returns a category (lead, support or spam), an urgency (low, medium or high), a confidence level, and a one-line reason.
