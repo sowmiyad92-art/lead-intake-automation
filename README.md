@@ -5,7 +5,7 @@ Automations fail silently, and urgent leads get lost. This flow takes every form
 I tested that on purpose. I swapped in a model that couldn't answer, and the flow logged one clean row for review and sent me exactly one alert. Nothing was lost.
 
 ## Demo Video
-https://youtu.be/MOm9Yc-Oyhs
+https://youtu.be/yocWpIJ7JXU
 
 ## How it works
 
